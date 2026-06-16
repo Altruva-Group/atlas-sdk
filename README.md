@@ -148,7 +148,7 @@ This project is licensed under the [Apache License 2.0](./LICENSE).
 
 ATLAS-SDK is maintained by the **Altruva Group** product engineering team. For questions or collaboration:
 
-- 📧 Email: [team@altruvagroup.io](mailto:team@altruvagroup.io)
+- 📧 Email: [altruvagroup@gmail.com](mailto:altruvagroup@gmail.com)
 - 🤝 GitHub: [altruva-group](https://github.com/altruva-group)
 
 ---
